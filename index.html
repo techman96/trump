@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Trump Tracker</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Retina is proprietary and not on Google Fonts; using Inter as closest open substitute -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="h-container">
+      <div id="h-title"></div>
+      <div id="legends_position">
+        <div class="legend_item">
+          <div id="legend_marker_tsi" class="legend_marker"></div>
+          <div class="legend_text">Trade-sensitive stocks</div>
+        </div>
+        <div class="legend_item">
+          <div id="legend_marker_sp" class="legend_marker"></div>
+          <div class="legend_text">S&P 500</div>
+        </div>
+      </div>
+      <div id="h-chart-container"></div>
+      <div id="h-note">
+        Note: Trade-sensitive stocks refers to a custom, market-value-weighted index of select
+        stocks.
+      </div>
+      <div id="h-source"></div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>

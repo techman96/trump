@@ -1,0 +1,112 @@
+#h-container {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  margin: 0 auto;
+}
+
+#h-title {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 20px;
+  margin-bottom: 0px;
+  flex-shrink: 0;
+}
+
+#h-note {
+  position: relative;
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 17px;
+  color: #666;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  margin-bottom: 5px;
+  flex-shrink: 0;
+  margin-top: 14px;
+}
+
+#h-source {
+  position: relative;
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 17px;
+  color: #666;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  margin-bottom: 10px;
+  flex-shrink: 0;
+}
+
+#h-chart-container {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  height: 500px;
+}
+
+.x-axis .domain {
+  display: none;
+}
+
+#legends_position {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.x-axis g.tick text {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 300;
+  text-anchor: middle;
+  fill: #333;
+}
+
+.legend_item,
+.legend_marker,
+.legend_text {
+  display: inline-block;
+}
+
+.legend_item {
+  margin-right: 10px;
+}
+
+.legend_marker {
+  width: 10px;
+  height: 10px;
+}
+
+#legend_marker_tsi {
+  background-color: #e8a176;
+}
+
+#legend_marker_sp {
+  background-color: #bebebe;
+}
+
+.legend_text {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  font-weight: 300;
+  font-size: 15px;
+  line-height: 20px;
+  margin-bottom: 0px;
+  flex-shrink: 0;
+}
+
+.tooltip {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 300;
+  color: #333333;
+}
